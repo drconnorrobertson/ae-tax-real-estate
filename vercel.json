@@ -9,6 +9,2331 @@
       "source": "/blog/str-tax-strategies-short-term-rental",
       "destination": "https://www.aetaxadvisors.com/blog/short-term-rental-tax-strategy-guide/",
       "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/purchase-price-identification/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/land-allocation-evidence/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/title-charge-detail/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/financing-fee-separation/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/prepaid-insurance-schedule/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/tax-proration-review/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/seller-credit-classification/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/preparer-allocation-decision/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/opening-asset-record/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/original-contract-scope/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/draw-payment-trail/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/work-completion-evidence/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/change-order-register/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/allowance-reconciliation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/direct-purchase-separation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/retainage-status-confirmation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/final-invoice-tie-out/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/asset-file-approval/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/pre-work-condition-evidence/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/damage-cause-documentation/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/roof-area-affected/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/material-specification-change/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/interior-work-separation/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/contractor-scope-breakdown/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/insurance-payment-tracking/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/preparer-capitalization-review/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/post-work-asset-update/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/existing-system-identifier/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/locations-served-inventory/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/replacement-invoice-detail/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/retained-component-evidence/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/installation-completion-date/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/shared-cost-allocation/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/old-schedule-reference/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/disposition-review-request/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/updated-depreciation-handoff/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/old-appliance-identifier/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/prior-depreciation-reference/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/delivery-location-evidence/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/ready-for-use-confirmation/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/removal-or-sale-record/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/warranty-credit-adjustment/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/preparer-asset-retirement/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/replacement-schedule-update/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/opening-room-inventory/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/original-purchase-references/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/replacement-item-receipts/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/personal-transfer-evidence/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/sale-proceeds-record/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/discarded-item-confirmation/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/room-location-update/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/study-overlap-check/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/preparer-schedule-changes/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/lease-deposit-terms/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/deposit-receipt-trail/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/tenant-liability-ledger/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/move-out-condition-report/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/damage-invoice-support/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/retained-amount-notice/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/refund-payment-evidence/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/income-recognition-review/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/tenant-balance-closure/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/gross-rent-report/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/manager-fee-breakdown/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/vendor-expense-references/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/reserve-opening-balance/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/reserve-movement-ledger/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/owner-transfer-match/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/refund-and-credit-tracking/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/property-level-book-tie-out/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/manager-exception-follow-up/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/pre-event-asset-records/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/damage-event-evidence/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/claim-determination-letter/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/insurance-payment-timeline/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/repair-versus-upgrade-detail/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/demolition-cost-separation/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/retained-asset-identification/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/preparer-casualty-review/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/post-restoration-basis-record/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/opening-escrow-balance/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/monthly-escrow-funding/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/lender-disbursement-detail/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/tax-authority-confirmation/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/refund-or-shortage-evidence/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/insurance-escrow-separation/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/property-tax-period-review/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/book-adjustment-approval/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/year-end-escrow-tie-out/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/closing-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/required-work-completion/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/utilities-and-access-readiness/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/rental-marketing-timeline/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/permit-and-restriction-review/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/lease-or-booking-record/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/owner-use-day-separation/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/preparer-service-date-conclusion/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/asset-schedule-date-entry/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/original-purchase-cost/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/improvement-cost-history/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/conversion-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/market-value-support/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/personal-use-timeline/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/rental-readiness-record/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/land-allocation-review/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/preparer-basis-determination/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/opening-rental-schedule/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/guest-occupied-day-record/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/family-use-day-record/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/maintenance-trip-support/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/blocked-day-explanations/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/related-person-stays/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/expense-source-inventory/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/allocation-method-review/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/preparer-use-classification/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/annual-calendar-reconciliation/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/service-agreement-detail/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/actual-service-logs/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/cleaning-frequency-evidence/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/staff-responsibility-records/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/guest-charge-separation/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/average-stay-computation-inputs/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/owner-service-time/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/preparer-reporting-analysis/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/next-season-service-changes/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/owner-task-categories/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/task-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/time-estimate-support/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/manager-activity-records/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/contractor-involvement-context/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/investor-activity-separation/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/household-participant-facts/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/preparer-test-application/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/year-end-log-review/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/all-work-hour-categories/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/real-estate-task-detail/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/non-real-estate-work-record/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/ownership-activity-inventory/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/spousal-participation-facts/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/employee-ownership-review/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/grouping-election-history/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/preparer-status-analysis/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/annual-evidence-update/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/loan-closing-statement/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/prior-debt-payoff-match/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/renovation-payment-trail/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/personal-transfer-identification/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/inter-account-transfer-bridge/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/interest-charge-record/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/debt-use-allocation-review/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/preparer-tracing-conclusion/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/future-proceeds-use-control/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/original-basis-schedule/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/accumulated-depreciation-detail/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/improvement-additions/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/asset-replacement-history/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/contract-sale-allocation/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/selling-expense-references/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/debt-payoff-separation/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/preparer-gain-and-recapture/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/final-asset-closure/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/property-identifier-list/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/vendor-scope-breakdown/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/personal-portion-separation/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/allocation-basis-evidence/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/total-invoice-reconciliation/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/reimbursement-and-refund-trail/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/reviewer-allocation-approval/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/recurring-expense-control/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/filed-return-inventory/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/original-acquisition-documents/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/prior-asset-schedule-request/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/claimed-depreciation-reconstruction/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/improvement-history/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/election-statement-search/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/error-period-mapping/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/preparer-correction-procedure/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/future-schedule-reconciliation/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/editorial-standards/",
+      "destination": "https://www.aetaxadvisors.com/editorial-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/single-family-long-term-rentals/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/duplexes/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/triplexes/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/fourplexes/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/small-apartment-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/large-apartment-communities/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/condominium-rentals/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/townhouse-rentals/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/short-term-rental-houses/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/vacation-cabins/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/beach-rentals/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mountain-rentals/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/mixed-use-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/owner-occupied-office-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/medical-office-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/dental-office-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/retail-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/restaurant-buildings/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/warehouses/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/self-storage-properties/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/manufacturing-properties/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/",
+      "destination": "/property-files/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/acquisition-basis-bridge/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/cost-segregation/cost-segregation-study-basis-bridge/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/improvement-project-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/improvements/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/placed-in-service-evidence/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-ready-to-rent-evidence-file/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/ownership-and-use-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-property-ownership-packet/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/rental-operation-record/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/depreciation-history-request/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/amendments/depreciation-error-method-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/loss-usability-questions/",
+      "destination": "https://www.aetaxadvisors.com/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/study-quote-scope-file/",
+      "destination": "https://www.aetaxadvisors.com/compare/cost-segregation-quote-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/return-preparer-handoff/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-acquisition/rental-acquisition-preparer-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/replacement-history-file/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/rental-operations/rental-appliance-replacement-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/planned-sale-preparation/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/property-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/rental-portfolios/state-implementation-map/",
+      "destination": "https://www.aetaxadvisors.com/workbooks/multistate/state-rental-income-handoff/",
+      "permanent": true
     }
   ],
   "buildCommand": "node scripts/seo-production.cjs && node scripts/check-rental-calculators.cjs && node scripts/check-rental-operating-calculators.cjs && node scripts/check-contractor-draw.cjs",
