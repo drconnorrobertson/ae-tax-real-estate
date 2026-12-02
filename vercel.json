@@ -9,6 +9,901 @@
       "source": "/blog/str-tax-strategies-short-term-rental",
       "destination": "https://www.aetaxadvisors.com/blog/short-term-rental-tax-strategy-guide/",
       "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/purchase-price-identification/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/land-allocation-evidence/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/title-charge-detail/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/financing-fee-separation/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/prepaid-insurance-schedule/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/tax-proration-review/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/seller-credit-classification/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/preparer-allocation-decision/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-closing-cost-allocation/opening-asset-record/",
+      "destination": "/property-files/deep-dive/rental-closing-cost-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/original-contract-scope/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/draw-payment-trail/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/work-completion-evidence/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/change-order-register/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/allowance-reconciliation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/direct-purchase-separation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/retainage-status-confirmation/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/final-invoice-tie-out/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/asset-file-approval/",
+      "destination": "/property-files/deep-dive/renovation-contractor-draw-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/pre-work-condition-evidence/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/damage-cause-documentation/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/roof-area-affected/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/material-specification-change/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/interior-work-separation/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/contractor-scope-breakdown/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/insurance-payment-tracking/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/preparer-capitalization-review/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/roof-project-repair-review/post-work-asset-update/",
+      "destination": "/property-files/deep-dive/roof-project-repair-review/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/existing-system-identifier/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/locations-served-inventory/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/replacement-invoice-detail/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/retained-component-evidence/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/installation-completion-date/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/shared-cost-allocation/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/old-schedule-reference/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/disposition-review-request/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/hvac-replacement-documentation/updated-depreciation-handoff/",
+      "destination": "/property-files/deep-dive/hvac-replacement-documentation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/old-appliance-identifier/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/prior-depreciation-reference/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/delivery-location-evidence/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/ready-for-use-confirmation/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/removal-or-sale-record/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/warranty-credit-adjustment/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/preparer-asset-retirement/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/appliance-replacement-asset-history/replacement-schedule-update/",
+      "destination": "/property-files/deep-dive/appliance-replacement-asset-history/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/opening-room-inventory/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/original-purchase-references/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/replacement-item-receipts/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/personal-transfer-evidence/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/sale-proceeds-record/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/discarded-item-confirmation/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/room-location-update/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/study-overlap-check/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/preparer-schedule-changes/",
+      "destination": "/property-files/deep-dive/furniture-inventory-at-rental-turnover/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/lease-deposit-terms/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/deposit-receipt-trail/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/tenant-liability-ledger/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/move-out-condition-report/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/damage-invoice-support/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/retained-amount-notice/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/refund-payment-evidence/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/income-recognition-review/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/security-deposit-accounting/tenant-balance-closure/",
+      "destination": "/property-files/deep-dive/security-deposit-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/gross-rent-report/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/manager-fee-breakdown/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/vendor-expense-references/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/reserve-opening-balance/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/reserve-movement-ledger/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/owner-transfer-match/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/refund-and-credit-tracking/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/property-level-book-tie-out/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/property-manager-statement-reconciliation/manager-exception-follow-up/",
+      "destination": "/property-files/deep-dive/property-manager-statement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/pre-event-asset-records/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/damage-event-evidence/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/claim-determination-letter/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/insurance-payment-timeline/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/repair-versus-upgrade-detail/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/demolition-cost-separation/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/retained-asset-identification/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/preparer-casualty-review/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-insurance-claim-restoration/post-restoration-basis-record/",
+      "destination": "/property-files/deep-dive/rental-insurance-claim-restoration/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/opening-escrow-balance/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/monthly-escrow-funding/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/lender-disbursement-detail/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/tax-authority-confirmation/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/refund-or-shortage-evidence/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/insurance-escrow-separation/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/property-tax-period-review/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/book-adjustment-approval/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/year-end-escrow-tie-out/",
+      "destination": "/property-files/deep-dive/rental-property-tax-escrow-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/closing-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/required-work-completion/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/utilities-and-access-readiness/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/rental-marketing-timeline/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/permit-and-restriction-review/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/lease-or-booking-record/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/owner-use-day-separation/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/preparer-service-date-conclusion/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-placed-in-service-evidence/asset-schedule-date-entry/",
+      "destination": "/property-files/deep-dive/rental-placed-in-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/original-purchase-cost/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/improvement-cost-history/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/conversion-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/market-value-support/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/personal-use-timeline/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/rental-readiness-record/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/land-allocation-review/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/preparer-basis-determination/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-conversion-use-records/opening-rental-schedule/",
+      "destination": "/property-files/deep-dive/rental-conversion-use-records/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/guest-occupied-day-record/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/family-use-day-record/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/maintenance-trip-support/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/blocked-day-explanations/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/related-person-stays/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/expense-source-inventory/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/allocation-method-review/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/preparer-use-classification/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/vacation-rental-owner-stays/annual-calendar-reconciliation/",
+      "destination": "/property-files/deep-dive/vacation-rental-owner-stays/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/service-agreement-detail/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/actual-service-logs/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/cleaning-frequency-evidence/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/staff-responsibility-records/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/guest-charge-separation/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/average-stay-computation-inputs/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/owner-service-time/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/preparer-reporting-analysis/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/str-guest-service-evidence/next-season-service-changes/",
+      "destination": "/property-files/deep-dive/str-guest-service-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/owner-task-categories/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/task-date-evidence/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/time-estimate-support/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/manager-activity-records/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/contractor-involvement-context/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/investor-activity-separation/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/household-participant-facts/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/preparer-test-application/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-participation-task-logs/year-end-log-review/",
+      "destination": "/property-files/deep-dive/rental-participation-task-logs/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/all-work-hour-categories/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/real-estate-task-detail/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/non-real-estate-work-record/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/ownership-activity-inventory/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/spousal-participation-facts/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/employee-ownership-review/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/grouping-election-history/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/preparer-status-analysis/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/real-estate-professional-work-calendar/annual-evidence-update/",
+      "destination": "/property-files/deep-dive/real-estate-professional-work-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/loan-closing-statement/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/prior-debt-payoff-match/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/renovation-payment-trail/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/personal-transfer-identification/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/inter-account-transfer-bridge/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/interest-charge-record/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/debt-use-allocation-review/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/preparer-tracing-conclusion/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/future-proceeds-use-control/",
+      "destination": "/property-files/deep-dive/rental-loan-proceeds-use-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/original-basis-schedule/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/accumulated-depreciation-detail/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/improvement-additions/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/asset-replacement-history/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/contract-sale-allocation/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/selling-expense-references/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/debt-payoff-separation/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/preparer-gain-and-recapture/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-sale-asset-register/final-asset-closure/",
+      "destination": "/property-files/deep-dive/rental-sale-asset-register/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/property-identifier-list/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/vendor-scope-breakdown/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/personal-portion-separation/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/allocation-basis-evidence/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/total-invoice-reconciliation/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/reimbursement-and-refund-trail/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/reviewer-allocation-approval/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/rental-portfolio-shared-expenses/recurring-expense-control/",
+      "destination": "/property-files/deep-dive/rental-portfolio-shared-expenses/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/filed-return-inventory/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/original-acquisition-documents/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/prior-asset-schedule-request/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/claimed-depreciation-reconstruction/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/improvement-history/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/election-statement-search/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/error-period-mapping/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/preparer-correction-procedure/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/property-files/deep-dive/prior-rental-depreciation-gaps/future-schedule-reconciliation/",
+      "destination": "/property-files/deep-dive/prior-rental-depreciation-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/editorial-standards/",
+      "destination": "https://www.aetaxadvisors.com/editorial-policy/",
+      "permanent": true
     }
   ],
   "buildCommand": "node scripts/seo-production.cjs && node scripts/check-rental-calculators.cjs && node scripts/check-rental-operating-calculators.cjs && node scripts/check-contractor-draw.cjs",
